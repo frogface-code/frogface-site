@@ -2,6 +2,11 @@
   // Cloudflare: serve the built site in ./public as static files (no server code).
   "name": "frogface",
   "compatibility_date": "2026-12-01",
+  // your own domain (Cloudflare creates the DNS records and HTTPS certificate on deploy)
+  "routes": [
+    { "pattern": "frogfacearchive.com", "custom_domain": true },
+    { "pattern": "www.frogfacearchive.com", "custom_domain": true }
+  ],
   "assets": {
     "directory": "./public",
     "not_found_handling": "404-page"
