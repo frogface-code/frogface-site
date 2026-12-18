@@ -1,0 +1,94 @@
+{
+ "title": "STUDYGOTCHI",
+ "year": "‘24",
+ "metaLeft": [
+  "GAME DESIGN",
+  "INTERACTIVE DESIGN",
+  "UI DESIGN",
+  "CHARACTER DESIGN"
+ ],
+ "metaRight": [
+  "GAME DESIGN",
+  "HOLON INSTITUTE OF TECHNOLOGY"
+ ],
+ "description": "Studygotchi is a mobile game inspired by Tamagotchi where players take care of a graphic design student instead of a virtual pet. The player must balance classes, assignments, work, and stress while keeping the character functioning and productive.\nDesigned in Figma, the project explores the gamification of everyday student life through a humorous and relatable concept.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Studygotchi is a mobile game inspired by Tamagotchi where players take care of a graphic design student instead of a virtual pet. The player must balance classes, assignments, work, and stress while keeping the character functioning and productive.\nDesigned in Figma, the project explores the gamification of everyday student life through a humorous and relatable concept."
+  },
+  {
+   "type": "img",
+   "src": "assets/studygotchi/studygotchi-01.jpg",
+   "alt": "STUDYGOTCHI",
+   "width": 521
+  },
+  {
+   "type": "img",
+   "src": "assets/studygotchi/studygotchi-02.jpg",
+   "alt": "STUDYGOTCHI",
+   "width": null
+  },
+  {
+   "type": "img",
+   "src": "assets/studygotchi/studygotchi-03.jpg",
+   "alt": "STUDYGOTCHI"
+  },
+  {
+   "type": "grid",
+   "stackMobile": false,
+   "cols": [
+    409,
+    409
+   ],
+   "items": [
+    {
+     "type": "video",
+     "src": "assets/studygotchi/studygotchi-04.mp4",
+     "poster": "assets/studygotchi/studygotchi-04.jpg",
+     "alt": "STUDYGOTCHI",
+     "ratio": "409/608"
+    },
+    {
+     "type": "video",
+     "src": "assets/studygotchi/studygotchi-05.mp4",
+     "poster": "assets/studygotchi/studygotchi-05.jpg",
+     "alt": "STUDYGOTCHI",
+     "ratio": "409/608"
+    }
+   ]
+  },
+  {
+   "type": "grid",
+   "stackMobile": false,
+   "cols": [
+    409,
+    409
+   ],
+   "items": [
+    {
+     "type": "video",
+     "src": "assets/studygotchi/studygotchi-06.mp4",
+     "poster": "assets/studygotchi/studygotchi-06.jpg",
+     "alt": "STUDYGOTCHI",
+     "ratio": "409/608"
+    },
+    {
+     "type": "video",
+     "src": "assets/studygotchi/studygotchi-07.mp4",
+     "poster": "assets/studygotchi/studygotchi-07.jpg",
+     "alt": "STUDYGOTCHI",
+     "ratio": "409/608"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "src": "assets/studygotchi/studygotchi-08.mp4",
+   "poster": "assets/studygotchi/studygotchi-08.jpg",
+   "alt": "STUDYGOTCHI",
+   "ratio": "409/608",
+   "width": 409
+  }
+ ]
+}

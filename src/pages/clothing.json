@@ -1,0 +1,167 @@
+{
+ "title": "CLOTHING",
+ "year": "‘00",
+ "metaLeft": [
+  "GRAPHIC DESIGN",
+  "ILLUSTRATION",
+  "CLOTHING DESIGN"
+ ],
+ "metaRight": [
+  "FREELANCE"
+ ],
+ "description": "",
+ "blocks": [
+  {
+   "type": "img",
+   "src": "assets/clothing/clothing-01.jpg",
+   "alt": "CLOTHING",
+   "width": 698
+  },
+  {
+   "type": "video",
+   "src": "assets/clothing/clothing-02.mp4",
+   "poster": "assets/clothing/clothing-02.jpg",
+   "alt": "CLOTHING",
+   "ratio": "228/266",
+   "width": 228
+  },
+  {
+   "type": "img",
+   "src": "assets/clothing/clothing-03.jpg",
+   "alt": "CLOTHING"
+  },
+  {
+   "type": "img",
+   "src": "assets/clothing/clothing-04.jpg",
+   "alt": "CLOTHING",
+   "width": 698
+  },
+  {
+   "type": "img",
+   "src": "assets/clothing/clothing-05.jpg",
+   "alt": "CLOTHING"
+  },
+  {
+   "type": "img",
+   "src": "assets/clothing/clothing-06.jpg",
+   "alt": "CLOTHING",
+   "width": 697
+  },
+  {
+   "type": "img",
+   "src": "assets/clothing/clothing-07.jpg",
+   "alt": "CLOTHING"
+  },
+  {
+   "type": "grid",
+   "stackMobile": false,
+   "cols": [
+    370,
+    367
+   ],
+   "items": [
+    {
+     "type": "video",
+     "src": "assets/clothing/clothing-08.mp4",
+     "poster": "assets/clothing/clothing-08.jpg",
+     "alt": "clothing",
+     "ratio": "370/659"
+    },
+    {
+     "type": "video",
+     "src": "assets/clothing/clothing-09.mp4",
+     "poster": "assets/clothing/clothing-09.jpg",
+     "alt": "clothing",
+     "ratio": "367/659"
+    }
+   ]
+  },
+  {
+   "type": "img",
+   "src": "assets/clothing/clothing-10.jpg",
+   "alt": "CLOTHING"
+  },
+  {
+   "type": "img",
+   "src": "assets/clothing/clothing-11.jpg",
+   "alt": "CLOTHING",
+   "width": 416
+  },
+  {
+   "type": "img",
+   "src": "assets/clothing/clothing-12.jpg",
+   "alt": "CLOTHING",
+   "width": 670
+  },
+  {
+   "type": "img",
+   "src": "assets/clothing/clothing-13.jpg",
+   "alt": "CLOTHING",
+   "width": 718
+  },
+  {
+   "type": "grid",
+   "stackMobile": false,
+   "cols": [
+    374,
+    374
+   ],
+   "items": [
+    {
+     "type": "video",
+     "src": "assets/clothing/clothing-14.mp4",
+     "poster": "assets/clothing/clothing-14.jpg",
+     "alt": "CLOTHING",
+     "ratio": "374/664"
+    },
+    {
+     "type": "video",
+     "src": "assets/clothing/clothing-15.mp4",
+     "poster": "assets/clothing/clothing-15.jpg",
+     "alt": "CLOTHING",
+     "ratio": "374/664"
+    }
+   ]
+  },
+  {
+   "type": "grid",
+   "stackMobile": false,
+   "cols": [
+    380,
+    380
+   ],
+   "items": [
+    {
+     "type": "img",
+     "src": "assets/clothing/clothing-16.jpg",
+     "alt": "CLOTHING"
+    },
+    {
+     "type": "img",
+     "src": "assets/clothing/clothing-17.jpg",
+     "alt": "CLOTHING"
+    }
+   ]
+  },
+  {
+   "type": "grid",
+   "stackMobile": false,
+   "cols": [
+    380,
+    380
+   ],
+   "items": [
+    {
+     "type": "img",
+     "src": "assets/clothing/clothing-18.jpg",
+     "alt": "CLOTHING"
+    },
+    {
+     "type": "img",
+     "src": "assets/clothing/clothing-19.jpg",
+     "alt": "CLOTHING"
+    }
+   ]
+  }
+ ]
+}

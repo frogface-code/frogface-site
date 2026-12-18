@@ -1,0 +1,37 @@
+{
+ "title": "CARMEL CRUSHER",
+ "year": "‘24",
+ "metaLeft": [
+  "CHARACTER DESIGN",
+  "ILLUSTRATION",
+  "POSTER DESIGN",
+  "STORYTELLING"
+ ],
+ "metaRight": [
+  "CHARACTER DESIGN",
+  "HOLON INSTITUTE OF TECHNOLOGY"
+ ],
+ "description": "The Carmel Crusher is a speculative project based on a fictional Israeli experiment from the 1960s that remained classified for decades. In the narrative, it is revealed following the events of 7/10 and escalating regional threats, positioned as a defensive technological response.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "The Carmel Crusher is a speculative project based on a fictional Israeli experiment from the 1960s that remained classified for decades. In the narrative, it is revealed following the events of 7/10 and escalating regional threats, positioned as a defensive technological response."
+  },
+  {
+   "type": "img",
+   "src": "assets/carmel-crusher/carmel-crusher-01.jpg",
+   "alt": "carmelcrusher",
+   "width": 519
+  },
+  {
+   "type": "img",
+   "src": "assets/carmel-crusher/carmel-crusher-02.jpg",
+   "alt": "carmelcrusher"
+  },
+  {
+   "type": "img",
+   "src": "assets/carmel-crusher/carmel-crusher-03.jpg",
+   "alt": "carmelcrusher"
+  }
+ ]
+}

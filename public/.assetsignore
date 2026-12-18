@@ -1,0 +1,3 @@
+# shop is on hold (shop.open = false in src/shop.mjs); remove these lines when it opens
+assets/shop
+js/shop.js

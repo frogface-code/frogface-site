@@ -1,0 +1,77 @@
+{
+ "title": "LANCE WORLD",
+ "year": "‘23",
+ "metaLeft": [
+  "WEB DESIGN",
+  "INTERACTIVE DESIGN",
+  "UI DESIGN",
+  "EXPERIMENTAL DESIGN"
+ ],
+ "metaRight": [
+  "WEB DESIGN",
+  "HOLON INSTITUTE OF TECHNOLOGY"
+ ],
+ "description": "A homage website inspired by Lance, the iconic drug dealer from Pulp Fiction. The design blends retro aesthetics with modern web styling to reflect Lance’s laid-back yet edgy lifestyle. Through color, imagery, and layout, the project recreates the film’s unique atmosphere while presenting curated lifestyle elements influenced by the character’s world.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "A homage website inspired by Lance, the iconic drug dealer from Pulp Fiction. The design blends retro aesthetics with modern web styling to reflect Lance’s laid-back yet edgy lifestyle. Through color, imagery, and layout, the project recreates the film’s unique atmosphere while presenting curated lifestyle elements influenced by the character’s world."
+  },
+  {
+   "type": "video",
+   "src": "assets/lance-world/lance-world-01.mp4",
+   "poster": "assets/lance-world/lance-world-01.jpg",
+   "alt": "LANCEWORLD",
+   "ratio": "618/421",
+   "width": 618
+  },
+  {
+   "type": "video",
+   "src": "assets/lance-world/lance-world-02.mp4",
+   "poster": "assets/lance-world/lance-world-02.jpg",
+   "alt": "lanceworld",
+   "ratio": "603/603",
+   "width": 603
+  },
+  {
+   "type": "video",
+   "src": "assets/lance-world/lance-world-03.mp4",
+   "poster": "assets/lance-world/lance-world-03.jpg",
+   "alt": "LANCEWORLD",
+   "ratio": "602/340",
+   "width": 602
+  },
+  {
+   "type": "video",
+   "src": "assets/lance-world/lance-world-04.mp4",
+   "poster": "assets/lance-world/lance-world-04.jpg",
+   "alt": "LANCEWORLD",
+   "ratio": "602/339",
+   "width": 602
+  },
+  {
+   "type": "video",
+   "src": "assets/lance-world/lance-world-05.mp4",
+   "poster": "assets/lance-world/lance-world-05.jpg",
+   "alt": "LANCEWORLD",
+   "ratio": "602/339",
+   "width": 602
+  },
+  {
+   "type": "video",
+   "src": "assets/lance-world/lance-world-06.mp4",
+   "poster": "assets/lance-world/lance-world-06.jpg",
+   "alt": "LANCEWORLD",
+   "ratio": "602/339",
+   "width": 602
+  },
+  {
+   "type": "video",
+   "src": "assets/lance-world/lance-world-07.mp4",
+   "poster": "assets/lance-world/lance-world-07.jpg",
+   "alt": "LANCEWORLD",
+   "ratio": "602/339",
+   "width": 602
+  }
+ ]
+}

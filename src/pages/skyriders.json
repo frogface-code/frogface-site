@@ -1,0 +1,105 @@
+{
+ "title": "SKYRIDERS",
+ "year": "‘26",
+ "metaLeft": [
+  "BRANDING",
+  "ILLUSTRATION",
+  "POSTER DESIGN",
+  "MENU DESIGN",
+  "MOTION GRAPHICS",
+  "CLOTHING DESIGN"
+ ],
+ "metaRight": [
+  "BRANDING",
+  "SAN REMO GROUP"
+ ],
+ "description": "Some design and merch I designed and illustrated for Skyriders Bar‘s 3rd birthday party. A local hotspot at Florentin. Based on the motorcycle club “The Skyriders”, the design derives from biker traditional oldschool tattoos and culture.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Some design and merch I designed and illustrated for Skyriders Bar‘s 3rd birthday party. A local hotspot at Florentin. Based on the motorcycle club “The Skyriders”, the design derives from biker traditional oldschool tattoos and culture."
+  },
+  {
+   "type": "video",
+   "src": "assets/skyriders/skyriders-01.mp4",
+   "poster": "assets/skyriders/skyriders-01.jpg",
+   "alt": "SKYRIDERS",
+   "ratio": "392/314",
+   "width": 392
+  },
+  {
+   "type": "video",
+   "src": "assets/skyriders/skyriders-02.mp4",
+   "poster": "assets/skyriders/skyriders-02.jpg",
+   "alt": "SKYRIDERS",
+   "ratio": "494/617",
+   "width": 494
+  },
+  {
+   "type": "grid",
+   "stackMobile": false,
+   "cols": [
+    317,
+    317
+   ],
+   "items": [
+    {
+     "type": "img",
+     "src": "assets/skyriders/skyriders-03.jpg",
+     "alt": "SKYRIDERS"
+    },
+    {
+     "type": "img",
+     "src": "assets/skyriders/skyriders-04.jpg",
+     "alt": "SKYRIDERS"
+    }
+   ]
+  },
+  {
+   "type": "img",
+   "src": "assets/skyriders/skyriders-05.jpg",
+   "alt": "SKYRIDERS",
+   "width": null
+  },
+  {
+   "type": "grid",
+   "stackMobile": false,
+   "cols": [
+    377,
+    377
+   ],
+   "items": [
+    {
+     "type": "img",
+     "src": "assets/skyriders/skyriders-06.jpg",
+     "alt": "SKYRIDERS"
+    },
+    {
+     "type": "img",
+     "src": "assets/skyriders/skyriders-07.jpg",
+     "alt": "SKYRIDERS"
+    }
+   ]
+  },
+  {
+   "type": "grid",
+   "stackMobile": false,
+   "cols": [
+    383,
+    377
+   ],
+   "items": [
+    {
+     "type": "img",
+     "src": "assets/skyriders/skyriders-08.jpg",
+     "alt": "SKYRIDERS"
+    },
+    {
+     "type": "img",
+     "src": "assets/skyriders/skyriders-09.jpg",
+     "alt": "SKYRIDERS"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "title": "SHUTZ",
+ "year": "‘24",
+ "metaLeft": [
+  "BRANDING",
+  "PACKAGE DESIGN",
+  "TYPOGRAPHY",
+  "LETTERING"
+ ],
+ "metaRight": [
+  "BRANDING",
+  "HOLON INSTITUTE OF TECHNOLOGY"
+ ],
+ "description": "SHUTZ OIL (שֶׁמֶן שׁוּץ) is a patriotic Israeli multipurpose firearm lubricant that bridges technical precision with fluid motion. Named after the Yiddish word for \"guard,\" the visual identity draws from firearm blueprints, utilizing a delicate grid system that is intentionally warped to mimic the viscous texture of the oil. The design blends modern Israeli heritage with a rugged, industrial aesthetic, creating a high-impact brand presence across both packaging and apparel.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "SHUTZ OIL (שֶׁמֶן שׁוּץ) is a patriotic Israeli multipurpose firearm lubricant that bridges technical precision with fluid motion. Named after the Yiddish word for \"guard,\" the visual identity draws from firearm blueprints, utilizing a delicate grid system that is intentionally warped to mimic the viscous texture of the oil. The design blends modern Israeli heritage with a rugged, industrial aesthetic, creating a high-impact brand presence across both packaging and apparel."
+  },
+  {
+   "type": "img",
+   "src": "assets/shutz/shutz-01.jpg",
+   "alt": "SHUTZ",
+   "width": 529
+  },
+  {
+   "type": "img",
+   "src": "assets/shutz/shutz-02.jpg",
+   "alt": "SHUTZ",
+   "width": 564
+  },
+  {
+   "type": "img",
+   "src": "assets/shutz/shutz-03.jpg",
+   "alt": "SHUTZ"
+  },
+  {
+   "type": "img",
+   "src": "assets/shutz/shutz-04.jpg",
+   "alt": "SHUTZ",
+   "width": 603
+  },
+  {
+   "type": "img",
+   "src": "assets/shutz/shutz-05.jpg",
+   "alt": "SHUTZ"
+  },
+  {
+   "type": "img",
+   "src": "assets/shutz/shutz-06.jpg",
+   "alt": "SHUTZ"
+  },
+  {
+   "type": "img",
+   "src": "assets/shutz/shutz-07.jpg",
+   "alt": "SHUTZ",
+   "width": 624
+  },
+  {
+   "type": "img",
+   "src": "assets/shutz/shutz-08.jpg",
+   "alt": "SHUTZ"
+  },
+  {
+   "type": "img",
+   "src": "assets/shutz/shutz-09.jpg",
+   "alt": "SHUTZ"
+  }
+ ]
+}

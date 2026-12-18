@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FROGFACE — posters, motion, illustration, branding, clothing</title>
+  <meta name="description" content="FROGFACE is a graphic design practice: posters, motion, illustration, branding and clothing.">
+  <meta property="og:title" content="FROGFACE — posters, motion, illustration, branding, clothing">
+  <meta property="og:description" content="FROGFACE is a graphic design practice: posters, motion, illustration, branding and clothing.">
+  <link rel="icon" href="assets/ui/favicon.png">
+  <link rel="preload" href="assets/fonts/inter-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  
+  <header class="topbar">
+    <a class="wordmark" href="./">FROGFACE</a>
+    <a class="logo" href="./"><img src="assets/ui/logo.png" alt="FROGFACE home" width="72" height="52"></a>
+    <div class="tb-r"><!--CART (<span data-cart-count>0</span>)-->
+    <button class="menu-btn" aria-expanded="false" aria-controls="sidebar">MENU</button></div>
+  </header>
+  <aside class="sidebar" id="sidebar">
+    <a class="logo side-logo" href="./"><img src="assets/ui/logo.png" alt="FROGFACE home" width="72" height="52"></a>
+    <nav aria-label="Projects">
+      <h2 class="as-row"><button class="proj-toggle" aria-expanded="true" aria-controls="proj-list">PROJECTS</button></h2>
+      <ul class="projects" id="proj-list">
+        <li><a href="tactikea/"><span class="n">TACTIKEA</span><span class="t">BRANDING</span></a></li>
+        <li><a href="kite-runner/"><span class="n">THE KITE RUNNER</span><span class="t">MOTION</span></a></li>
+        <li><a href="carmel-crusher/"><span class="n">CARMEL CRUSHER</span><span class="t">ILLUSTRATION</span></a></li>
+        <li><a href="pawnstars/"><span class="n">PAWNSTARS</span><span class="t">WEB DESIGN</span></a></li>
+        <li><a href="skyriders/"><span class="n">SKYRIDERS</span><span class="t">BRANDING</span></a></li>
+        <li><a href="shutz/"><span class="n">SHUTZ</span><span class="t">BRANDING</span></a></li>
+        <li><a href="lance-world/"><span class="n">LANCE WORLD</span><span class="t">WEB DESIGN</span></a></li>
+        <li><a href="studygotchi/"><span class="n">STUDYGOTCHI</span><span class="t">GAME DESIGN</span></a></li>
+      </ul>
+      <ul class="extra">
+        <li><a href="playground/"><span class="n">PLAYGROUND</span></a></li>
+        <li><a href="clothing/"><span class="n">CLOTHING</span></a></li>
+        <li><span class="soon" aria-disabled="true"><span class="n">SHOP</span><span class="t">SOON</span></span></li>
+      </ul>
+    </nav>
+    <ul class="contact">
+      <li><a href="https://www.instagram.com/frogface.archive/" target="_blank" rel="noopener"><img src="assets/ui/insta.svg" alt="" width="31" height="31">FROGFACE.ARCHIVE</a></li>
+      <li><a href="https://mail.google.com/mail/u/0/?fs=1&to=frogface.info@gmail.com&su=Project+Inquiry&body=Hey,+I+saw+your+work+and+want+to+talk+about+a+project&tf=cm" target="_blank" rel="noopener"><img src="assets/ui/mail.svg" alt="" width="31" height="22">FROGFACE.INFO@GMAIL.COM</a></li>
+    </ul>
+  </aside>
+  <main class="content home">
+    <h1 class="sr-only">FROGFACE</h1>
+    <header class="p-head home-head">
+      <ul class="meta-l"><li>POSTERS</li><li>MOTION</li><li>ILLUSTRATION</li><li>BRANDING</li><li>CLOTHING</li></ul>
+      <div class="meta-r">
+        <p>2027 — OPEN SPOTS</p>
+        <a class="cta" href="https://mail.google.com/mail/u/0/?fs=1&amp;to=frogface.info@gmail.com&amp;su=Project+Inquiry&amp;body=Hey,+I+saw+your+work+and+want+to+talk+about+a+project&amp;tf=cm" target="_blank" rel="noopener">PROJECT INQUIRY →</a>
+      </div>
+    </header>
+    <div class="hero">
+      <video class="type" src="assets/home/frogface-type.mp4" poster="assets/home/frogface-type-poster.jpg" muted loop playsinline autoplay data-autoplay aria-label="FROGFACE ARCHIVE"></video>
+      <figure class="frog-stage" id="frog">
+        <video src="assets/home/frog.mp4" muted loop playsinline preload="none" aria-label="FROGFACE dithered 3D frog head, spinning"></video>
+      </figure>
+    </div>
+    <a class="latest" href="tactikea/">LATEST — TACTIKEA →</a>
+  </main>
+  <script type="importmap">{"imports":{"three":"./vendor/three/three.module.min.js","three/addons/":"./vendor/three/addons/"}}</script>
+  <link rel="modulepreload" href="./vendor/three/three.module.min.js">
+  <link rel="modulepreload" href="./js/frog.js">
+  <link rel="modulepreload" href="./assets/home/frog-model.js">
+  <script type="module">
+    import { mountFrog } from './js/frog.js';
+    const host = document.getElementById('frog');
+    // The looping video is only a backup: it shows if the live 3D frog can't start.
+    const fallback = () => { if (host.classList.contains('live') || host.classList.contains('fallback')) return;
+      host.classList.add('fallback'); host.querySelector('video')?.play().catch(() => {}); };
+    if (host) { if (mountFrog(host, './assets/home/frog-model.js', fallback) === false) fallback(); setTimeout(fallback, 12000); }
+  </script>
+  <footer class="overlay">
+    <span>© <span class="nm">FROGFACE </span>2026</span>
+    <a class="ofw" href="https://mail.google.com/mail/u/0/?fs=1&amp;to=frogface.info@gmail.com&amp;su=Project+Inquiry&amp;body=Hey,+I+saw+your+work+and+want+to+talk+about+a+project&amp;tf=cm" target="_blank" rel="noopener">OPEN FOR WORK</a>
+    <a href="https://www.instagram.com/frogface.archive/" target="_blank" rel="noopener">FROGFACE.ARCHIVE</a>
+  </footer>
+  
+  <script src="js/menu.js" defer></script>
+</body>
+</html>

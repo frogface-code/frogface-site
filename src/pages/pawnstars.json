@@ -1,0 +1,47 @@
+{
+ "title": "PAWNSTARS",
+ "year": "‘23",
+ "metaLeft": [
+  "WEB DESIGN",
+  "INTERACTIVE DESIGN",
+  "UI DESIGN",
+  "EXPERIMENTAL DESIGN"
+ ],
+ "metaRight": [
+  "WEB DESIGN",
+  "HOLON INSTITUTE OF TECHNOLOGY"
+ ],
+ "description": "PAWNSTARS is a fictional online pawnshop inspired by Pulp Fiction, where the boundary between legal and illicit is intentionally blurred. The site contrasts an ordinary storefront of worn goods with a hidden underground section referencing the film’s darker underworld.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "PAWNSTARS is a fictional online pawnshop inspired by Pulp Fiction, where the boundary between legal and illicit is intentionally blurred. The site contrasts an ordinary storefront of worn goods with a hidden underground section referencing the film’s darker underworld."
+  },
+  {
+   "type": "video",
+   "src": "assets/pawnstars/pawnstars-01.mp4",
+   "poster": "assets/pawnstars/pawnstars-01.jpg",
+   "alt": "PAWNSTARS",
+   "ratio": "768/425"
+  },
+  {
+   "type": "video",
+   "src": "assets/pawnstars/pawnstars-02.mp4",
+   "poster": "assets/pawnstars/pawnstars-02.jpg",
+   "alt": "PAWNSTARS",
+   "ratio": "768/419"
+  },
+  {
+   "type": "video",
+   "src": "assets/pawnstars/pawnstars-04.mp4",
+   "poster": "assets/pawnstars/pawnstars-04.jpg",
+   "alt": "PAWNSTARS",
+   "ratio": "768/420"
+  },
+  {
+   "type": "img",
+   "src": "assets/pawnstars/pawnstars-03.jpg",
+   "alt": "PAWNSTARS"
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "title": "THE KITE RUNNER",
+ "year": "‘23",
+ "metaLeft": [
+  "TITLE SEQUENCE",
+  "TITLE DESIGN",
+  "MOTION GRAPHICS",
+  "EDITORIAL COLLAGE"
+ ],
+ "metaRight": [
+  "TITLE SEQUENCE",
+  "HIT"
+ ],
+ "description": "We were asked to create a title sequence for a book of our choice. I chose The Kite Runner, drawing inspiration from Afghan/Persian design and 1970s Afghan music. I really enjoyed the process and exploring how to translate my personal style beyond illustration into motion.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "We were asked to create a title sequence for a book of our choice. I chose The Kite Runner, drawing inspiration from Afghan/Persian design and 1970s Afghan music. I really enjoyed the process and exploring how to translate my personal style beyond illustration into motion."
+  },
+  {
+   "type": "video",
+   "src": "assets/kite-runner/kite-runner-01.mp4",
+   "poster": "assets/kite-runner/kite-runner-01.jpg",
+   "alt": "THE KITE RUNNER",
+   "ratio": "740/417"
+  },
+  {
+   "type": "grid",
+   "stackMobile": true,
+   "cols": [
+    366,
+    364
+   ],
+   "items": [
+    {
+     "type": "img",
+     "src": "assets/kite-runner/kite-runner-02.jpg",
+     "alt": "KITERUNNER"
+    },
+    {
+     "type": "img",
+     "src": "assets/kite-runner/kite-runner-03.jpg",
+     "alt": "KITERUNNER"
+    }
+   ]
+  },
+  {
+   "type": "grid",
+   "stackMobile": true,
+   "cols": [
+    364,
+    366
+   ],
+   "items": [
+    {
+     "type": "img",
+     "src": "assets/kite-runner/kite-runner-04.jpg",
+     "alt": "KITERUNNER"
+    },
+    {
+     "type": "img",
+     "src": "assets/kite-runner/kite-runner-05.jpg",
+     "alt": "KITERUNNER"
+    }
+   ]
+  },
+  {
+   "type": "grid",
+   "stackMobile": true,
+   "cols": [
+    365,
+    364
+   ],
+   "items": [
+    {
+     "type": "img",
+     "src": "assets/kite-runner/kite-runner-06.jpg",
+     "alt": "KITERUNNER"
+    },
+    {
+     "type": "img",
+     "src": "assets/kite-runner/kite-runner-07.jpg",
+     "alt": "KITERUNNER"
+    }
+   ]
+  },
+  {
+   "type": "grid",
+   "stackMobile": true,
+   "cols": [
+    364,
+    366
+   ],
+   "items": [
+    {
+     "type": "img",
+     "src": "assets/kite-runner/kite-runner-08.jpg",
+     "alt": "KITERUNNER"
+    },
+    {
+     "type": "img",
+     "src": "assets/kite-runner/kite-runner-09.jpg",
+     "alt": "KITERUNNER"
+    }
+   ]
+  },
+  {
+   "type": "grid",
+   "stackMobile": true,
+   "cols": [
+    365,
+    364
+   ],
+   "items": [
+    {
+     "type": "img",
+     "src": "assets/kite-runner/kite-runner-10.jpg",
+     "alt": "KITERUNNER"
+    },
+    {
+     "type": "img",
+     "src": "assets/kite-runner/kite-runner-11.jpg",
+     "alt": "KITERUNNER"
+    }
+   ]
+  },
+  {
+   "type": "grid",
+   "stackMobile": true,
+   "cols": [
+    364,
+    365
+   ],
+   "items": [
+    {
+     "type": "img",
+     "src": "assets/kite-runner/kite-runner-12.jpg",
+     "alt": "KITERUNNER"
+    },
+    {
+     "type": "img",
+     "src": "assets/kite-runner/kite-runner-13.jpg",
+     "alt": "KITERUNNER"
+    }
+   ]
+  }
+ ]
+}

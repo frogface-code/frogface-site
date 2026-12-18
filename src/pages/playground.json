@@ -1,0 +1,316 @@
+{
+ "title": "PLAYGROUND",
+ "year": "‘00",
+ "metaLeft": [
+  "ANIMATION",
+  "ILLUSTRATION",
+  "TATTOO",
+  "GRAFFITI"
+ ],
+ "metaRight": [
+  "A LITTLE BIT OF THIS A LITTLE BIT OF THAT",
+  "FREELANCE"
+ ],
+ "description": "",
+ "blocks": [
+  {
+   "type": "grid",
+   "stackMobile": false,
+   "cols": [
+    376,
+    376
+   ],
+   "items": [
+    {
+     "type": "video",
+     "src": "assets/playground/playground-01.mp4",
+     "poster": "assets/playground/playground-01.jpg",
+     "alt": "PLAYGROUND",
+     "ratio": "376/376"
+    },
+    {
+     "type": "video",
+     "src": "assets/playground/playground-02.mp4",
+     "poster": "assets/playground/playground-02.jpg",
+     "alt": "PLAYGROUND",
+     "ratio": "376/376"
+    }
+   ]
+  },
+  {
+   "type": "grid",
+   "stackMobile": false,
+   "cols": [
+    376,
+    376
+   ],
+   "items": [
+    {
+     "type": "video",
+     "src": "assets/playground/playground-03.mp4",
+     "poster": "assets/playground/playground-03.jpg",
+     "alt": "PLAYGROUND",
+     "ratio": "376/376"
+    },
+    {
+     "type": "video",
+     "src": "assets/playground/playground-04.mp4",
+     "poster": "assets/playground/playground-04.jpg",
+     "alt": "PLAYGROUND",
+     "ratio": "376/376"
+    }
+   ]
+  },
+  {
+   "type": "grid",
+   "stackMobile": false,
+   "cols": [
+    376,
+    376
+   ],
+   "items": [
+    {
+     "type": "video",
+     "src": "assets/playground/playground-05.mp4",
+     "poster": "assets/playground/playground-05.jpg",
+     "alt": "PLAYGROUND",
+     "ratio": "376/376"
+    },
+    {
+     "type": "video",
+     "src": "assets/playground/playground-06.mp4",
+     "poster": "assets/playground/playground-06.jpg",
+     "alt": "PLAYGROUND",
+     "ratio": "376/376"
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "src": "assets/playground/playground-07.mp4",
+   "poster": "assets/playground/playground-07.jpg",
+   "alt": "PLAYGROUND",
+   "ratio": "777/437"
+  },
+  {
+   "type": "img",
+   "src": "assets/playground/playground-08.jpg",
+   "alt": "PLAYGROUND"
+  },
+  {
+   "type": "grid",
+   "stackMobile": false,
+   "cols": [
+    376,
+    376
+   ],
+   "items": [
+    {
+     "type": "img",
+     "src": "assets/playground/playground-09.jpg",
+     "alt": "PLAYGROUND"
+    },
+    {
+     "type": "img",
+     "src": "assets/playground/playground-10.jpg",
+     "alt": "PLAYGROUND"
+    }
+   ]
+  },
+  {
+   "type": "grid",
+   "stackMobile": false,
+   "cols": [
+    376,
+    376
+   ],
+   "items": [
+    {
+     "type": "img",
+     "src": "assets/playground/playground-11.jpg",
+     "alt": "PLAYGROUND"
+    },
+    {
+     "type": "img",
+     "src": "assets/playground/playground-12.jpg",
+     "alt": "PLAYGROUND"
+    }
+   ]
+  },
+  {
+   "type": "grid",
+   "stackMobile": false,
+   "cols": [
+    376,
+    375
+   ],
+   "items": [
+    {
+     "type": "img",
+     "src": "assets/playground/playground-13.jpg",
+     "alt": "PLAYGROUND"
+    },
+    {
+     "type": "img",
+     "src": "assets/playground/playground-14.jpg",
+     "alt": "PLAYGROUND"
+    }
+   ]
+  },
+  {
+   "type": "grid",
+   "stackMobile": false,
+   "cols": [
+    376,
+    376
+   ],
+   "items": [
+    {
+     "type": "img",
+     "src": "assets/playground/playground-15.jpg",
+     "alt": "PLAYGROUND"
+    },
+    {
+     "type": "img",
+     "src": "assets/playground/playground-16.jpg",
+     "alt": "PLAYGROUND"
+    }
+   ]
+  },
+  {
+   "type": "grid",
+   "stackMobile": false,
+   "cols": [
+    370,
+    386
+   ],
+   "items": [
+    {
+     "type": "img",
+     "src": "assets/playground/playground-17.jpg",
+     "alt": "PLAYGROUND"
+    },
+    {
+     "type": "img",
+     "src": "assets/playground/playground-18.jpg",
+     "alt": "PLAYGROUND"
+    }
+   ]
+  },
+  {
+   "type": "grid",
+   "stackMobile": false,
+   "cols": [
+    375,
+    375
+   ],
+   "items": [
+    {
+     "type": "img",
+     "src": "assets/playground/playground-19.jpg",
+     "alt": "PLAYGROUND"
+    },
+    {
+     "type": "img",
+     "src": "assets/playground/playground-20.jpg",
+     "alt": "PLAYGROUND"
+    }
+   ]
+  },
+  {
+   "type": "grid",
+   "stackMobile": false,
+   "cols": [
+    376,
+    375
+   ],
+   "items": [
+    {
+     "type": "img",
+     "src": "assets/playground/playground-21.jpg",
+     "alt": "PLAYGROUND"
+    },
+    {
+     "type": "img",
+     "src": "assets/playground/playground-22.jpg",
+     "alt": "PLAYGROUND"
+    }
+   ]
+  },
+  {
+   "type": "grid",
+   "stackMobile": false,
+   "cols": [
+    376,
+    376
+   ],
+   "items": [
+    {
+     "type": "img",
+     "src": "assets/playground/playground-23.jpg",
+     "alt": "PLAYGROUND"
+    },
+    {
+     "type": "img",
+     "src": "assets/playground/playground-24.jpg",
+     "alt": "PLAYGROUND"
+    }
+   ]
+  },
+  {
+   "type": "grid",
+   "stackMobile": false,
+   "cols": [
+    376,
+    376
+   ],
+   "items": [
+    {
+     "type": "img",
+     "src": "assets/playground/playground-25.jpg",
+     "alt": "PLAYGROUND"
+    },
+    {
+     "type": "img",
+     "src": "assets/playground/playground-26.jpg",
+     "alt": "PLAYGROUND"
+    }
+   ]
+  },
+  {
+   "type": "img",
+   "src": "assets/playground/playground-27.jpg",
+   "alt": "PLAYGROUND",
+   "width": 640
+  },
+  {
+   "type": "img",
+   "src": "assets/playground/playground-28.jpg",
+   "alt": "PLAYGROUND"
+  },
+  {
+   "type": "video",
+   "src": "assets/playground/playground-29.mp4",
+   "poster": "assets/playground/playground-29.jpg",
+   "alt": "playground",
+   "ratio": "454/804",
+   "width": 454
+  },
+  {
+   "type": "video",
+   "src": "assets/playground/playground-30.mp4",
+   "poster": "assets/playground/playground-30.jpg",
+   "alt": "playground",
+   "ratio": "452/804",
+   "width": 452
+  },
+  {
+   "type": "video",
+   "src": "assets/playground/playground-31.mp4",
+   "poster": "assets/playground/playground-31.jpg",
+   "alt": "PLAYGROUND",
+   "ratio": "452/803",
+   "width": 452
+  }
+ ]
+}
