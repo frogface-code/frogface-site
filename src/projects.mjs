@@ -8,7 +8,7 @@ export const site = {
   inquiryUrl: 'https://mail.google.com/mail/u/0/?fs=1&to=frogface.info@gmail.com&su=Project+Inquiry&body=Hey,+I+saw+your+work+and+want+to+talk+about+a+project&tf=cm',
   // Inquiry form (/inquiry/). Messages are emailed to you by Web3Forms (free, 250/month).
   // Paste the access key from web3forms.com here. While it's empty, the form opens a filled-in Gmail draft instead.
-  form: { accessKey: '' },
+  form: { accessKey: '51f15ee6-0a9a-46ce-bcba-051596f8b5ca' },
   year: 2026,
   // centre of the bottom bar (links to the inquiry)
   ticker: 'OPEN FOR WORK',
