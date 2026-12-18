@@ -155,15 +155,38 @@ function page(slug, p, root, body) {
   </main>`}
   <footer class="overlay">
     <span>© <span class="nm">${esc(site.name)} </span>${site.year}</span>
-    <a class="ofw" href="${esc(site.inquiryUrl)}" target="_blank" rel="noopener">${esc(site.ticker)}</a>
+    <a class="ofw" href="${esc(site.inquiryUrl)}" target="_blank" rel="noopener" data-iq-open>${esc(site.ticker)}</a>
     <a href="${site.overlayInstagram.url}" target="_blank" rel="noopener">${esc(site.overlayInstagram.handle)}</a>
   </footer>
   ${shop.open ? cartDrawer(root) : ''}
-  <script src="${root}js/menu.js" defer></script>${shop.open ? `
+  ${inquiryModal(root)}
+  <script src="${root}js/menu.js" defer></script>
+  <script src="${root}js/inquiry.js" defer></script>${shop.open ? `
   <script src="${root}js/shop.js" defer></script>` : ''}
 </body>
 </html>
 `;
+}
+
+function inquiryModal(root) {
+  const chips = home.services.map(s => `<label><input type="checkbox" name="services" value="${esc(s)}"><span>${esc(s)}</span></label>`).join('');
+  return `<div class="iq-wrap" id="inquiry" hidden>
+    <div class="iq-scrim" data-iq-close></div>
+    <section class="iq-panel" role="dialog" aria-modal="true" aria-labelledby="iq-title">
+      <header class="iq-head"><h2 id="iq-title">PROJECT INQUIRY</h2><button class="iq-x" type="button" data-iq-close aria-label="Close">CLOSE</button></header>
+      <form class="iq" id="iq" novalidate data-key="${esc(site.form.accessKey)}" data-email="${esc(site.email)}">
+        <div class="iq-row">
+          <label class="fld"><span>NAME *</span><input name="name" autocomplete="name" required maxlength="120"></label>
+          <label class="fld"><span>EMAIL *</span><input name="email" type="email" autocomplete="email" required maxlength="200"></label>
+        </div>
+        <fieldset class="opt"><legend>WHAT DO YOU NEED</legend>${chips}</fieldset>
+        <label class="fld"><span>MESSAGE *</span><textarea name="message" rows="6" required maxlength="5000" placeholder="Tell me about the project, timeline and budget."></textarea></label>
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="add" type="submit">SEND →</button>
+        <p class="iq-msg" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </div>`;
 }
 
 function homeBody(h, root) {
@@ -174,7 +197,7 @@ function homeBody(h, root) {
       <ul class="meta-l">${h.services.map(s => `<li>${esc(s)}</li>`).join('')}</ul>
       <div class="meta-r">
         <p>${esc(h.status)}</p>
-        <a class="cta" href="${esc(site.inquiryUrl)}" target="_blank" rel="noopener">${esc(h.cta)} →</a>
+        <a class="cta" href="${esc(site.inquiryUrl)}" target="_blank" rel="noopener" data-iq-open>${esc(h.cta)} →</a>
       </div>
     </header>
     <div class="hero">

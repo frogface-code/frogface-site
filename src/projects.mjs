@@ -1,11 +1,14 @@
 // All site content lives here. Each project becomes /<slug>/index.html.
-// Block types: text, label, img, pair, triple, video, svg
+// Block types: text, label, img, pair, triple, grid, video, svg
 export const site = {
   name: 'FROGFACE',
   instagram: { handle: 'FROGFACE.ARCHIVE', url: 'https://www.instagram.com/frogface.archive/' },
   email: 'frogface.info@gmail.com',
   // opens a pre-filled Gmail compose window (used for PROJECT INQUIRY and the sidebar email)
   inquiryUrl: 'https://mail.google.com/mail/u/0/?fs=1&to=frogface.info@gmail.com&su=Project+Inquiry&body=Hey,+I+saw+your+work+and+want+to+talk+about+a+project&tf=cm',
+  // Inquiry form (/inquiry/). Messages are emailed to you by Web3Forms (free, 250/month).
+  // Paste the access key from web3forms.com here. While it's empty, the form opens a filled-in Gmail draft instead.
+  form: { accessKey: '' },
   year: 2026,
   // centre of the bottom bar (links to the inquiry)
   ticker: 'OPEN FOR WORK',

@@ -73,10 +73,28 @@
   </main>
   <footer class="overlay">
     <span>© <span class="nm">FROGFACE </span>2026</span>
-    <a class="ofw" href="https://mail.google.com/mail/u/0/?fs=1&amp;to=frogface.info@gmail.com&amp;su=Project+Inquiry&amp;body=Hey,+I+saw+your+work+and+want+to+talk+about+a+project&amp;tf=cm" target="_blank" rel="noopener">OPEN FOR WORK</a>
+    <a class="ofw" href="https://mail.google.com/mail/u/0/?fs=1&amp;to=frogface.info@gmail.com&amp;su=Project+Inquiry&amp;body=Hey,+I+saw+your+work+and+want+to+talk+about+a+project&amp;tf=cm" target="_blank" rel="noopener" data-iq-open>OPEN FOR WORK</a>
     <a href="https://www.instagram.com/frogface.archive/" target="_blank" rel="noopener">FROGFACE.ARCHIVE</a>
   </footer>
   
+  <div class="iq-wrap" id="inquiry" hidden>
+    <div class="iq-scrim" data-iq-close></div>
+    <section class="iq-panel" role="dialog" aria-modal="true" aria-labelledby="iq-title">
+      <header class="iq-head"><h2 id="iq-title">PROJECT INQUIRY</h2><button class="iq-x" type="button" data-iq-close aria-label="Close">CLOSE</button></header>
+      <form class="iq" id="iq" novalidate data-key="" data-email="frogface.info@gmail.com">
+        <div class="iq-row">
+          <label class="fld"><span>NAME *</span><input name="name" autocomplete="name" required maxlength="120"></label>
+          <label class="fld"><span>EMAIL *</span><input name="email" type="email" autocomplete="email" required maxlength="200"></label>
+        </div>
+        <fieldset class="opt"><legend>WHAT DO YOU NEED</legend><label><input type="checkbox" name="services" value="POSTERS"><span>POSTERS</span></label><label><input type="checkbox" name="services" value="MOTION"><span>MOTION</span></label><label><input type="checkbox" name="services" value="ILLUSTRATION"><span>ILLUSTRATION</span></label><label><input type="checkbox" name="services" value="BRANDING"><span>BRANDING</span></label><label><input type="checkbox" name="services" value="CLOTHING"><span>CLOTHING</span></label></fieldset>
+        <label class="fld"><span>MESSAGE *</span><textarea name="message" rows="6" required maxlength="5000" placeholder="Tell me about the project, timeline and budget."></textarea></label>
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="add" type="submit">SEND →</button>
+        <p class="iq-msg" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </div>
   <script src="../js/menu.js" defer></script>
+  <script src="../js/inquiry.js" defer></script>
 </body>
 </html>
