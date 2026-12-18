@@ -1,4 +1,4 @@
-// Inquiry pop-up (opened by PROJECT INQUIRY and OPEN FOR WORK): sends through Web3Forms when an access key is set, otherwise opens a filled-in Gmail draft.
+// Inquiry pop-up (opened by PROJECT INQUIRY and OPEN FOR WORK). Sends through Web3Forms; the visitor never leaves the site.
 (() => {
   const wrap = document.getElementById('inquiry'), f = document.getElementById('iq'); if (!wrap || !f) return;
   let last = null;
@@ -25,10 +25,7 @@
     const services = d.getAll('services').join(', ') || '—';
     const lines = [`Name: ${name}`, `Email: ${email}`, `Needs: ${services}`, '', text];
     const key = f.dataset.key;
-    if (!key) {
-      const u = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(f.dataset.email)}&su=${encodeURIComponent('Project Inquiry — ' + name)}&body=${encodeURIComponent(lines.join('\n'))}`;
-      window.open(u, '_blank', 'noopener'); return say('OPENED AN EMAIL DRAFT. HIT SEND THERE.');
-    }
+    if (!key) return say(`FORM ISN’T SET UP YET. EMAIL ME AT ${f.dataset.email.toUpperCase()}.`, true);
     btn.disabled = true; say('SENDING…');
     try {
       const r = await fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
