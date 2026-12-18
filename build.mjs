@@ -7,7 +7,6 @@ const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>
 const href = (slug, root) => `${root}${slug}/`;
 
 function sidebar(current, root) {
-  const fold = current.startsWith('shop') || extraNav.some(n => n.slug === current);
   const rows = nav.map(n => `
         <li><a href="${href(n.slug, root)}"${n.slug === current ? ' aria-current="page"' : ''}><span class="n">${esc(n.title)}</span><span class="t">${esc(n.tag)}</span></a></li>`).join('');
   const extra = extraNav.map(n => `
@@ -23,8 +22,8 @@ function sidebar(current, root) {
   <aside class="sidebar" id="sidebar">
     <a class="logo side-logo" href="${root || './'}"><img src="${root}assets/ui/logo.png" alt="${site.name} home" width="72" height="52"></a>
     <nav aria-label="Projects">
-      <h2 class="as-row"><button class="proj-toggle" aria-expanded="${!fold}" aria-controls="proj-list">PROJECTS</button></h2>
-      <ul class="projects" id="proj-list"${fold ? ' hidden' : ''}>${rows}
+      <h2 class="as-row"><button class="proj-toggle" aria-expanded="false" aria-controls="proj-list">PROJECTS</button></h2>
+      <ul class="projects folded" id="proj-list">${rows}
       </ul>
       <ul class="extra">${extra}
         ${shop.open ? `<li><a href="${href('shop', root)}"${current.startsWith('shop') ? ' aria-current="page"' : ''}><span class="n">SHOP</span></a></li>

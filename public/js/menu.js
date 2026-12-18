@@ -19,10 +19,12 @@ if (vids.length && 'IntersectionObserver' in window) {
 }
 
 
-// Fold / unfold the project list (folded on Playground, Clothing and Shop)
+// Project list: folded on desktop until PROJECTS is clicked (always open in the phone menu)
 const pt = document.querySelector('.proj-toggle');
 const pl = document.getElementById('proj-list');
-if (pt && pl) pt.addEventListener('click', () => {
-  const open = pl.hidden; pl.hidden = !open;
-  pt.setAttribute('aria-expanded', open);
-});
+if (pt && pl) {
+  const desk = matchMedia('(min-width: 761px)');
+  const sync = () => pt.setAttribute('aria-expanded', desk.matches ? !pl.classList.contains('folded') : true);
+  pt.addEventListener('click', () => { if (desk.matches) { pl.classList.toggle('folded'); sync(); } });
+  desk.addEventListener?.('change', sync); sync();
+}
