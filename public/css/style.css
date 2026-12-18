@@ -245,3 +245,12 @@ s { opacity: .5; margin-right: 6px; }
 .iq-open { overflow: hidden; }
 .fld textarea::placeholder { color: #777; }
 @media (max-width: 760px) { .iq-wrap { padding: 0; align-items: end; } .iq-panel { border-width: 1px 0 0; max-height: 92svh; padding: 18px 16px 24px; } }
+/* phones: home page fits one screen, no scrolling */
+@media (max-width: 760px) {
+  html:has(body.pg-home), body.pg-home { height: 100%; overflow: hidden; overscroll-behavior: none; }
+  .content.home { box-sizing: border-box; height: calc(100svh - 39px - var(--tick)); min-height: 0; padding: 20px 20px 52px; overflow: hidden; }
+  .content.home .hero { flex: 1 1 auto; min-height: 0; justify-content: center; }
+  .home .hero > * { --S: max(180px, min(100cqw, (100svh - 330px) / 1.07)); }
+  .content.home > .home-head + .hero { margin-top: 12px; }
+  .content.home > .latest { margin-top: 12px; }
+}

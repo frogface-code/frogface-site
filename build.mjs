@@ -142,7 +142,7 @@ function page(slug, p, root, body) {
   <link rel="preload" href="${root}assets/fonts/inter-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="${root}css/style.css">
 </head>
-<body>
+<body class="pg-${slug.replace(/\//g, "-")}">
   ${sidebar(slug, root)}
   ${body || `<main class="content">
     <header class="p-head">
